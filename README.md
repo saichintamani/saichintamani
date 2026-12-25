@@ -1,198 +1,179 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:FF6B00,100:1A1A2E&height=220&section=header&text=Sai%20Chintamani&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineering%20Student%20%C2%B7%20Multi-Agent%20Systems%20%C2%B7%20Builder&descAlignY=58&descSize=20" width="100%" alt="Banner"/>
-</p>
+cat > update-readme.py <<'PY'
+import base64
+import json
+import subprocess
+import sys
+from pathlib import Path
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32"/>
-  <b>Hi, I'm Sai</b>
-</p>
+OWNER = "saichintamani"
+REPO = "saichintamani"
+PATH = "README.md"
+ENDPOINT = f"repos/{OWNER}/{REPO}/contents/{PATH}"
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=FF6B00&center=true&vCenter=true&width=900&lines=Built+Lumina+%E2%80%94+ISRO+Lunar+Digital+Twin;Architecting+Samvaad+AI,+PrepMind+AI,+and+MediReach+AI;Building+Agentic+IDEs+%26+MCP+Protocols;Multi-Agent+Orchestration+%7C+NLP+%7C+LLMs;10%2B+Certifications+%7C+Always+Shipping;AI+Engineering+Student+%40+GHRCE+Nagpur" alt="Typing SVG" />
-</h1>
+def gh(*args):
+    result = subprocess.run(
+        ["gh", "api", *args],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode:
+        print(result.stderr, file=sys.stderr)
+        raise SystemExit(result.returncode)
+    return result.stdout
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sai-chintamani-a87b5b315">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=saichintamani&label=Profile%20Views&color=FF6B00&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/saichintamani?style=for-the-badge&color=FF6B00&labelColor=1A1A2E" alt="Followers" />
-</p>
+def replace_once(text, old, new):
+    if old not in text:
+        raise RuntimeError(f"Expected text not found:\n{old[:160]}")
+    return text.replace(old, new, 1)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/🎓_10+-Certifications-FF6B00?style=flat-square&labelColor=1A1A2E" />
-  <img src="https://img.shields.io/badge/🏆_IEEE-Hackathon-FF6B00?style=flat-square&labelColor=1A1A2E" />
-  <img src="https://img.shields.io/badge/☁️_Oracle-AI_Foundations-FF6B00?style=flat-square&labelColor=1A1A2E" />
-</p>
+payload = json.loads(gh(ENDPOINT, "--ref", "main"))
+readme = base64.b64decode(payload["content"]).decode("utf-8")
+sha = payload["sha"]
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B00,100:1A1A2E&height=3&width=900" width="100%"/>
-</p>
+old_typing = "Built+Lumina+%E2%80%94+ISRO+Lunar+Digital+Twin;Architecting+Samvaad+AI,+PrepMind+AI,+and+MediReach+AI;Building+Agentic+IDEs+%26+MCP+Protocols;Multi-Agent+Orchestration+%7C+NLP+%7C+LLMs;10%2B+Certifications+%7C+Always+Shipping;AI+Engineering+Student+%40+GHRCE+Nagpur"
+new_typing = "AI+Engineering+Student;Computer+Vision;Machine+Learning;Multi-Agent+Systems;LUMINA;AOS+and+AIDP;MCP+Development;SIH+2026;Bharatiya+Antariksh+Hackathon+2026;AI+Research+and+Engineering"
+readme = replace_once(readme, old_typing, new_typing)
 
-<table align="center">
-<tr>
-<td align="center" width="20%">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="55" alt="🎓"/><br/>
-  <b>10+</b><br/><sub>Certifications</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="55" alt="💻"/><br/>
-  <b>6</b><br/><sub>Live Builds</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="55" alt="🤖"/><br/>
-  <b>5</b><br/><sub>Agents Shipped</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30c/512.gif" width="55" alt="🌌"/><br/>
-  <b>Lumina</b><br/><sub>ISRO Space Twin</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="55" alt="🚀"/><br/>
-  <b>2026</b><br/><sub>Always Shipping</sub>
-</td>
-</tr>
-</table>
+readme = readme.replace(
+    "https://www.linkedin.com/in/sai-chintamani-a87b5b315",
+    "https://www.linkedin.com/in/sai-chintamani",
+)
 
----
+readme = replace_once(
+    readme,
+    "education:   B.Tech AI Engineering, GHRCE Nagpur (2nd Year)",
+    "education:   B.Tech in Artificial Intelligence Engineering, GHRCE Nagpur (Third Year)\n"
+    "cgpa:        8.52/10\n"
+    "graduation:  2028",
+)
 
-## 👋 About Me
+readme = replace_once(
+    readme,
+    "- 🎓 2nd-year **B.Tech in AI Engineering** @ G.H. Raisoni College of Engineering, Nagpur",
+    "- 🎓 Third-year **B.Tech in Artificial Intelligence Engineering** @ "
+    "G.H. Raisoni College of Engineering, Nagpur — CGPA: **8.52/10**, "
+    "expected graduation: **2028**",
+)
 
-```yaml
-name:        Sai Chintamani
-role:        AI Engineering Student
-focus:       Multi-Agent Systems · LLMs · EdTech
-education:   B.Tech AI Engineering, GHRCE Nagpur (2nd Year)
-based_in:    Nagpur, Maharashtra, India
-currently:   Architecting Samvaad AI, MediReach AI, PrepMind AI & MCP Servers
-linkedin:    linkedin.com/in/sai-chintamani-a87b5b315
-```
+readme = readme.replace(
+    "https://portfolio-delta-two-qf280bbhsg.vercel.app/",
+    "https://sai-chintamani-portfolio.vercel.app/",
+)
 
-- 🎓 2nd-year **B.Tech in AI Engineering** @ G.H. Raisoni College of Engineering, Nagpur
-- 🌕 Built **[Lumina: ISRO Lunar Digital Twin](https://github.com/saichintamani/Lumina-)** — a 3D WebGL simulation of 64 autonomous rover swarms, explainable AI, NavCam ML vision, Earth-Moon latency, and spectroscopy at Faustini Crater — inspired by Chandrayaan-2
-- 🗣️ Architected **Samvaad AI** — an advanced real-time conversational intelligence platform
-- 🤖 Built **MediReach AI** — a multi-agent rural healthcare assistant for an "Agents for Good" track
-- 🛠️ Building **PrepMind AI** — an EdTech SaaS for Indian engineering students' placement prep
-- 🔍 Developed **sai-roadmap-mcp** — a deeply technical Model Context Protocol server featuring a from-scratch semantic search engine
-- 📜 **10+ certifications** across Google Cloud, Microsoft Azure, Oracle, and IEEE-led programs — see the [Certifications Portal](#-certifications-portal) below
-- 📚 Following a structured AI engineering roadmap — see [my 2026 roadmap](#-2026-roadmap--ai-engineering-pipeline)
-- 🌍 Based in Nagpur — into solo travel & photography when not building
+experience_marker = "- 🌍 Based in Nagpur — into solo travel & photography when not building\n"
+experience_block = """- 🌍 Based in Nagpur — into solo travel & photography when not building
 
 ---
 
-## 🧰 Tech Stack & Parameter Matrix
+## 💼 Professional Experience & 2026 Milestones
 
-```mermaid
-mindmap
-  root((Sai's Core<br/>Arsenal))
-    AI & ML
-      LLM Orchestration
-      Prompt Engineering
-      Semantic Search
-      Multi-Agent Systems
-    Frontend
-      React & Next.js
-      Tailwind CSS
-      Vite
-      Framer Motion
-    Backend
-      Node.js
-      Python
-      FastAPI
-      Supabase
-    DevOps & Tools
-      Git & GitHub
-      Vercel
-      Model Context Protocol
-      n8n Automation
-```
+| Organization | Role / Program | Duration | Focus |
+|---|---|---|---|
+| **Proteus Arc** | Machine Learning Head Intern | 6 October 2026 – 6 January 2027 | Machine learning and practical AI/ML engineering |
+| **Intellipaat** | AI & Data Science Program | November 2025 – December 2026 | Academic association with **IIT Indore** |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,react,nextjs,fastapi,supabase,nodejs,javascript,html,css,git,github,figma,vscode" />
-</p>
+### 🏆 2026 Hackathon Achievements
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-FF6B00?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3_Animation-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+- **Smart India Hackathon 2026** — Selected at the internal college-level stage and nominated/selected for the national-level selection stage.
+- **Bharatiya Antariksh Hackathon 2026** — Successfully cleared Round 1. [Verify credential](https://certificate.hack2skill.com/verify/2026H2S06BAH-P34727).
+- **GSoC 2027 preparation** — Ongoing open-source preparation focused on **Computer Vision**, with Python as a secondary area. I am contributing to my understanding of established repositories and improving implementation skills; I have not been selected or accepted.
+"""
+readme = replace_once(readme, experience_marker, experience_block)
 
----
+readme = replace_once(
+    readme,
+    "    AI & ML\n      LLM Orchestration",
+    "    AI & ML\n      Machine Learning\n      Deep Learning\n"
+    "      Computer Vision\n      Natural Language Processing\n"
+    "      Generative AI\n      LLM Orchestration",
+)
 
-## 🌌 I Know My Portfolio
+readme = replace_once(
+    readme,
+    "      Supabase\n    DevOps & Tools",
+    "      Supabase\n      SQL\n      Data Analysis\n    DevOps & Tools",
+)
 
-<div align="center">
-  <a href="https://portfolio-delta-two-qf280bbhsg.vercel.app/" target="_blank">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:1A1A2E&height=120&section=header&text=I+Know+My+Portfolio&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" alt="Portfolio Banner"/>
-  </a>
-</div>
+readme = readme.replace(
+    "<i>🔭 Currently exploring multi-agent orchestration & EdTech for engineering students in India</i>",
+    "<i>🔭 Currently focused on computer vision, multi-agent systems, semantic search, and AI engineering</i>",
+)
 
-<p align="center">
-  <a href="https://sai-chintamani-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Explore_My_Interactive_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF6B00&labelColor=1A1A2E" />
-  </a>
-</p>
+lumina_old = "https://antigravity-faxkdjo57-sai-chintamanis-projects.vercel.app/"
+lumina_new = "https://lumina-zeta-sand.vercel.app/"
+readme = readme.replace(lumina_old, lumina_new)
 
----
+readme = readme.replace(
+    "| **MediReach AI** | 🌐 [Live Demo Link in Repo](https://github.com/saichintamani/medireach) "
+    "| Interact with the rural healthcare multi-agent system. |",
+    "| **MediReach AI** | 🌐 [medireach-gamma.vercel.app](https://medireach-gamma.vercel.app/) "
+    "| Interact with the rural and emergency healthcare platform. |",
+)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:FF6B00,100:1A1A2E&height=100&section=header&text=Pinnacle+AI+Deployments&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%" alt="Projects Banner"/>
-</div>
+projects_start = readme.index("## 📌 Projects Portal")
+live_start = readme.index(
+    "---\n\n## 🚀 Live Deployments & Demonstrations",
+    projects_start,
+)
 
-## 📌 Projects Portal
+projects_block = """## 📌 Projects Portal
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🌕 [Lumina — ISRO Lunar Digital Twin](https://github.com/saichintamani/Lumina-)
-A production-ready **3D WebGL mission intelligence platform** for ISRO's lunar South Pole exploration at Faustini Crater, powered by Chandrayaan-2 radar data.
+### 🌕 [LUMINA — Lunar Mission Intelligence](https://github.com/saichintamani/Lumina-)
+A production-ready AI-powered lunar mission intelligence platform.
 
-🤖 `64 Boids Rovers` · 🧠 `Explainable AI` · ⏱️ `Earth-Moon Latency` · 📸 `NavCam ML HUD`
+🤖 `3D Lunar Environment` · 🚙 `Rover Swarm` · 🧭 `A* Path Planning` · 🧠 `Browser AI Assistant`
 
-Runs 64 autonomous micro-rovers via the Boids algorithm at 60 FPS in WebGL, with a 9-stage guided Demo Mode, volumetric spectroscopy, and a solar flare scenario engine — all in the browser.
+Includes a 3D lunar environment, rover swarm simulation, A* path planning, mission timeline, and browser-based AI assistant.
 
-[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Visit_Platform-00C7FF?style=flat-square)](https://antigravity-faxkdjo57-sai-chintamanis-projects.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Visit_Platform-00C7FF?style=flat-square)](https://lumina-zeta-sand.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔍 [sai-roadmap-mcp](https://github.com/saichintamani/sai-roadmap-mcp)
-A deeply technical Model Context Protocol (MCP) server featuring a **from-scratch semantic search engine**—no external embeddings.
+### 🛰️ AOS — AI-Oriented System Project
+An AI-oriented system project included in my major portfolio.
 
-🐍 `Python/NumPy` · 📊 `TF-IDF + SVD` · 🔌 `MCP Protocol`
+`AI-Oriented System` · `Portfolio Project`
 
-Implements Latent Semantic Analysis (LSA), PMI bigram detection, and precise evaluation metrics directly integrated with Claude Desktop.
+Detailed implementation claims are intentionally limited to verified project documentation.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 [MediReach AI](https://github.com/saichintamani/medireach)
-A high-tech, multi-agent rural healthcare assistant built for the **"Agents for Good"** track, featuring a stunning cybernetic UI.
+### 🔍 [MCP Semantic Search Engine](https://github.com/saichintamani/sai-roadmap-mcp)
+A Model Context Protocol server with a **from-scratch semantic search engine**.
 
-🤖 `4 Agents` · 🖥️ `React/Next.js` · 🧠 `Gemini Pro`
+🐍 `Python/NumPy` · 📊 `TF-IDF + SVD` · 🔤 `LSA + PMI Bigrams` · 🔌 `MCP Protocol`
 
-Orchestrates Locator, First-Aid, Medicine, and Scheme agents in perfect coordination via an interactive 3D digital twin interface.
+Uses Latent Semantic Analysis, PMI-based bigram detection, and a baseline Word2Vec implementation. It does not depend on external search APIs.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 [MediReach AI](https://github.com/saichintamani/MediReach-AI)
+An AI-powered rural and emergency healthcare platform.
+
+🖥️ `Next.js` · ✨ `Gemini` · 📍 `Google Places` · 🛡️ `Prompt-Injection Defenses`
+
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Visit_Platform-00C7FF?style=flat-square)](https://medireach-gamma.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [AIDP — AI Interpretability and Detection Platform](https://github.com/saichintamani/AIDP)
+A temporal leakage detection and mechanistic interpretability engine for ML auditing.
+
+🔍 `Temporal Leakage Detection` · 🧠 `Mechanistic Interpretability` · 🧪 `14 Mechanistic Tests`
+
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Explore_AIDP-00C7FF?style=flat-square)](https://aidp-platform.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -201,8 +182,6 @@ Orchestrates Locator, First-Aid, Medicine, and Scheme agents in perfect coordina
 An elite EdTech SaaS platform designed to supercharge Indian engineering students' placement preparation.
 
 🖥️ `React/Vite` · 🎯 `DSA IDE` · 🧠 `GPT-4o`
-
-Features secure authentication, Razorpay integrations, PDF-to-Quiz generative AI pipelines, and a premium `#FF6B00` brand aesthetic.
 
 </td>
 </tr>
@@ -214,200 +193,61 @@ An advanced conversational intelligence platform providing seamless multi-lingua
 
 🤖 `Real-time AI` · 🎙️ `Speech-to-Text` · 🧠 `LLM Orchestration`
 
-Engineered a robust frontend with dynamic voice visualization and highly responsive chat interfaces for an immersive user experience.
-
 </td>
-<td width="50%" valign="top">
+<td width=\"50%\" valign=\"top\">
 
 ### 🍪 [OREO Landing Page](https://github.com/saichintamani/OREO-Landing-Page)
-A premium, highly animated single-page brand site celebrating the classic "twist, lick, dunk" experience.
+A premium, highly animated single-page brand site.
 
 🎨 `Vanilla JS` · ✨ `Scroll Reveal` · 🖱️ `Custom Cursor`
-
-Features a fluid 12-flavor product catalog with live filtering, continuous marquee animations, and an interactive cart UI.
 
 </td>
 </tr>
 </table>
 
 📄 [Browse all project repositories →](https://github.com/saichintamani?tab=repositories)
+"""
+readme = readme[:projects_start] + projects_block + readme[live_start:]
 
----
+readme = readme.replace(
+    "antigravity-faxkdjo57-sai-chintamanis-projects.vercel.app/",
+    "lumina-zeta-sand.vercel.app/",
+)
 
-## 🚀 Live Deployments & Demonstrations
+# Update the live deployment table entries.
+readme = readme.replace(
+    "| 🌕 **Lumina — ISRO Lunar Twin**",
+    "| 🌕 **Lumina — Lunar Mission Intelligence**",
+)
+medline = "| **MediReach AI** | 🌐 [medireach-gamma.vercel.app](https://medireach-gamma.vercel.app/) | Interact with the rural and emergency healthcare platform. |"
+if medline in readme:
+    readme = readme.replace(
+        medline,
+        medline
+        + "\n| **AIDP** | 🌐 [aidp-platform.vercel.app](https://aidp-platform.vercel.app) "
+          "| Explore temporal leakage detection and mechanistic interpretability workflows. |",
+        1,
+    )
 
-| Project | Live URL | Description |
-|---|---|---|
-| 🌕 **Lumina — ISRO Lunar Twin** | 🌐 [antigravity-faxkdjo57-sai-chintamanis-projects.vercel.app](https://antigravity-faxkdjo57-sai-chintamanis-projects.vercel.app/) | Explore the 3D lunar simulation — NavCam, Boids Swarm, AI Orchestrator & Earth-Moon Latency. |
-| **MediReach AI** | 🌐 [Live Demo Link in Repo](https://github.com/saichintamani/medireach) | Interact with the rural healthcare multi-agent system. |
-| **PrepMind AI** | 🌐 [prep-mind-ai-chi.vercel.app](https://prep-mind-ai-chi.vercel.app/) | Explore the EdTech placement prep SaaS and PDF-to-Quiz generators. |
-| **Samvaad AI** | 🌐 [samvaadai.vercel.app](https://samvaadai.vercel.app/) | Test the real-time multilingual voice intelligence platform. |
-| **OREO Website** | 🌐 [Live Demo Link in Repo](https://github.com/saichintamani/OREO-Landing-Page) | View the high-fidelity scroll animations and flavor catalog. |
+updated = base64.b64encode(readme.encode("utf-8")).decode("ascii")
 
----
+request = {
+    "message": "Update profile README for 2026",
+    "content": updated,
+    "sha": sha,
+    "branch": "main",
+}
 
-## 🎓 Certifications Portal
+tmp = Path("/tmp/saichintamani-readme-update.json")
+tmp.write_text(json.dumps(request))
 
-<table align="center" width="100%">
-<tr><td>
+gh(
+    "--method", "PUT",
+    ENDPOINT,
+    "--input", str(tmp),
+)
 
-<div align="center">
+print("README.md updated successfully.")
+PY
 
-### 📜 Credentials Dashboard
-
-</div>
-
-| ☁️ Cloud & AI Platforms | 🤖 Generative AI | 🏆 Competitions & Workshops |
-|---|---|---|
-| Google Cloud — *Intro to AI & ML* (Jun 2025) | Microsoft Azure — *GenAI for Business w/ OpenAI* (May 2024) | IEEE Computer Society — *Cygnus 2025 Hackathon* (Nov 2025) |
-| Microsoft India — *Intro to AI & ML* (May 2024) | Google × Kaggle — *5-Day AI Agents: Vibe Coding* (2026) | IEEE CIS — *Talk To Code: MCP Agentverse* (Aug 2025) |
-| Oracle — *Cloud Infra AI Foundations Associate* (Oct 2025) ✅ | | |
-
-| 🐍 Python & Data | 
-|---|
-| IIT Bombay (Spoken Tutorial) — *Python 3.4.3 Training* — Score: **90.1%** (Nov 2025) |
-| IIT Bombay (Spoken Tutorial) — *Python for Machine Learning* — Score: **94.0%** (Jun 2026) |
-| Intellipaat — *SQL Course Certification* — Credential ID `31679-913167-374099` ✅ |
-
-<div align="center">
-
-**10+ Certifications** &nbsp;·&nbsp; **3 with verified credential links** &nbsp;·&nbsp; **4 issuing platforms**
-
-📄 [Full breakdown with skills tagged →](docs/certifications.md)
-
-</div>
-
-</td></tr>
-</table>
-
----
-
-## 🗺️ 2026 Roadmap & AI Engineering Pipeline
-
-```mermaid
-flowchart TD
-    %% High-Tech Cybernetic Styling & Glowing Parameters
-    classDef root fill:#0D1117,stroke:#FF6B00,stroke-width:4px,color:#fff,stroke-dasharray: 5 5
-    classDef phase fill:#1A1A2E,stroke:#38bdf8,stroke-width:2px,color:#fff
-    classDef tech fill:#0f172a,stroke:#a855f7,stroke-width:2px,color:#fff
-    classDef shipped fill:#064e3b,stroke:#34d399,stroke-width:3px,color:#fff
-    classDef pending fill:#451a03,stroke:#fbbf24,stroke-width:2px,color:#fff
-
-    Root(((2026 AI Engineering<br/>Mission Control))):::root
-
-    subgraph Q1 [Q1: Foundation & Data Mastery]
-        direction TB
-        M1[Math for ML & Stats]:::phase
-        M2[SQL & Data Preprocessing]:::tech
-    end
-
-    subgraph Q2 [Q2: Intelligence Architecture]
-        direction TB
-        D1[Deep Learning & NLP]:::phase
-        D2[MediReach AI Shipped]:::shipped
-        D3[Samvaad AI Shipped]:::shipped
-    end
-
-    subgraph Q3 [Q3: Production & Scale]
-        direction TB
-        A1[AI Engineering & LLM Systems]:::phase
-        A2[PrepMind AI MVP]:::shipped
-    end
-
-    subgraph Q4 [Q4: Advanced Agentic Ecosystems]
-        direction TB
-        S1[ML Systems Design]:::phase
-        S2[Agentic IDEs & MCP Protocols]:::shipped
-        S3[sai-roadmap-mcp Deployed]:::shipped
-        S4[🌕 Lumina ISRO Digital Twin]:::shipped
-    end
-
-    %% Animated Data Flow Pipeline
-    Root -.-|Initialization| Q1
-    Q1 ==>|Weights Extracted| Q2
-    Q2 ==>|Models Optimized| Q3
-    Q3 ==>|Agents Deployed| Q4
-
-    %% Internal linking for dense, advanced visual
-    M1 --- M2
-    D1 --- D2 --- D3
-    A1 --- A2
-    S1 --- S2 --- S3 --- S4
-```
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:1A1A2E&height=100&section=header&text=Building+the+Future,+One+Agent+at+a+Time&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%" alt="Animated Banner"/>
-</div>
-
-📄 Full breakdown in [docs/roadmap.md](docs/roadmap.md)
-
----
-
-## 🏆 Trophies & Milestones
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saichintamani&theme=tokyonight&margin-w=15&margin-h=15&column=7&no-frame=true" alt="GitHub Trophies" />
-</p>
-
----
-
-## 📈 Profile Summary Cards
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saichintamani&theme=tokyonight" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saichintamani&theme=tokyonight" width="24%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saichintamani&theme=tokyonight" width="24%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saichintamani&theme=tokyonight" width="24%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saichintamani&theme=tokyonight&utcOffset=+5.5" width="24%" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saichintamani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=FF6B00" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saichintamani&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saichintamani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saichintamani&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=FF6B00&line=FF6B00&point=FFFFFF" width="100%" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake-dark.svg">
-  </picture>
-</p>
-
-> Auto-updates daily via [.github/workflows/snake.yml](.github/workflows/snake.yml)
-
----
-
-## 📫 Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sai-chintamani-a87b5b315">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>🔭 Currently exploring multi-agent orchestration & EdTech for engineering students in India</i>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:FF6B00,100:0D1117&height=120&section=footer&animation=fadeIn" width="100%"/>
+python3 update-readme.py
