@@ -370,9 +370,11 @@ flowchart TD
 ## 🏆 Trophies & Milestones
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saichintamani&theme=tokyonight&margin-w=15&margin-h=15&column=7&no-frame=true" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/🏆_SIH_2026-National_Nominee-FF6B00?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/🛰️_BAH_2026-Round_1_Cleared-38BDF8?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/⚡_IEEE-Cygnus_%26_MCP-A855F7?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/🎓_IIT_Bombay_Python-94%25_Peak-34D399?style=for-the-badge&labelColor=0D1117" />
 </p>
-
 ---
 
 ## 📈 Profile Summary Cards
@@ -392,7 +394,7 @@ flowchart TD
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saichintamani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=FF6B00" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=saichintamani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=FF6B00" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=saichintamani&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00" width="48%" />
 </p>
 
