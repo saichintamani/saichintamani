@@ -60,25 +60,34 @@
 
 ```yaml
 name:        Sai Chintamani
-role:        AI Engineering Student
-focus:       Multi-Agent Systems · LLMs · EdTech
-education:   B.Tech AI Engineering, GHRCE Nagpur (2nd Year)
+role:        AI Engineering Student | Aspiring AI/ML Engineer
+focus:       Multi-Agent Systems · LLMs · Applied AI Research · Computer Vision
+education:   B.Tech AI Engineering, GHRCE Nagpur (3rd Year · 6th Semester)
+cgpa:        8.52 / 10
 based_in:    Nagpur, Maharashtra, India
-currently:   Architecting Samvaad AI, MediReach AI, PrepMind AI & MCP Servers
+currently:   Exploring AI Research, Agentic Systems & Production-Grade AI
+experience:  ML Engineering Intern · Proteus Arc (Oct 2026 – Jan 2027)
+programme:   AI & Data Science · Intellipaat (Academic Association with IIT Indore)
+learning:    Deep Learning · Research Engineering · RAG · Cloud AI
 linkedin:    linkedin.com/in/sai-chintamani-a87b5b315
-```
+github:      github.com/saichintamani
+portfolio:   sai-chintamani-portfolio.vercel.app
 
-- 🎓 2nd-year **B.Tech in AI Engineering** @ G.H. Raisoni College of Engineering, Nagpur
-- 🌕 Built **[Lumina: ISRO Lunar Digital Twin](https://github.com/saichintamani/Lumina-)** — a 3D WebGL simulation of 64 autonomous rover swarms, explainable AI, NavCam ML vision, Earth-Moon latency, and spectroscopy at Faustini Crater — inspired by Chandrayaan-2
-- 🗣️ Architected **Samvaad AI** — an advanced real-time conversational intelligence platform
-- 🤖 Built **MediReach AI** — a multi-agent rural healthcare assistant for an "Agents for Good" track
-- 🛠️ Building **PrepMind AI** — an EdTech SaaS for Indian engineering students' placement prep
-- 🔍 Developed **sai-roadmap-mcp** — a deeply technical Model Context Protocol server featuring a from-scratch semantic search engine
-- 📜 **10+ certifications** across Google Cloud, Microsoft Azure, Oracle, and IEEE-led programs — see the [Certifications Portal](#-certifications-portal) below
-- 📚 Following a structured AI engineering roadmap — see [my 2026 roadmap](#-2026-roadmap--ai-engineering-pipeline)
-- 🌍 Based in Nagpur — into solo travel & photography when not building
-
----
+- 🎓 3rd-year B.Tech in Artificial Intelligence Engineering (6th Semester) @ G.H. Raisoni College of Engineering, Nagpur — CGPA: 8.52/10.
+- 📚 Pursuing the AI & Data Science Programme at Intellipaat, in academic association with IIT Indore (November 2025 – December 2026), strengthening my foundations in machine learning, data science and applied AI.
+- 🌕 Built LUMINA – Lunar Mission Intelligence — an ISRO-inspired lunar digital twin featuring 3D lunar simulation, autonomous rover coordination, A* path planning, ML-based vision and mission intelligence.
+- 🧠 Developing AOS — exploring intelligent agent orchestration, autonomous workflows and advanced AI system architectures.
+- 🔬 Developed AIDP – Temporal Leakage Detection & Mechanistic Interpretability Engine, focused on temporal leakage detection, mechanistic interpretability and AI system auditing.
+- 🤖 Built MediReach AI — a multi-agent rural healthcare assistance platform designed around accessible healthcare and intelligent agent workflows.
+- 🗣️ Architected Samvaad AI — a real-time conversational intelligence platform exploring advanced AI-powered interactions.
+- 🚀 Building PrepMind AI — an EdTech SaaS platform focused on placement preparation for Indian engineering students.
+- 🔍 Developed sai-roadmap-mcp — a Model Context Protocol server featuring a from-scratch semantic search engine using TF-IDF, SVD and PMI.
+- 💼 ML Engineering Intern @ Proteus Arc — gaining practical experience in machine learning engineering and applied AI (October 2026 – January 2027).
+- 🏆 Smart India Hackathon (SIH) 2026: Achieved recognition during the internal selection process at GHRCE Nagpur, with the project nominated/selected for the national-level SIH process.
+- 🛰️ Bharatiya Antariksh Hackathon 2026: Successfully cleared Round 1, participating in a space-technology-focused innovation challenge.
+- 📜 Earned 10+ professional certifications across Google Cloud, Microsoft Azure, Oracle and IEEE-led programmes.
+- 📚 Following a structured 2026–2028 AI Engineering & Research Roadmap, focusing on ML fundamentals, deep learning, research papers, LLMs and production-grade AI systems.
+- 🌍 Based in Nagpur, India — passionate about building impactful technology, exploring AI research, solo travelling and photography.
 
 ## 🧰 Tech Stack & Parameter Matrix
 
