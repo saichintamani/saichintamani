@@ -119,8 +119,6 @@ flowchart LR
   AIDP --> AGENTS
   AEOS --> LUMINA
 
-  ---
-
 ## 🌌 Interactive Portfolio
 
 <div align="center">
