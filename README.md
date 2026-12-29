@@ -48,27 +48,3 @@ flowchart LR
   MCP --> LUMINA
   AIDP --> AGENTS
   AEOS --> LUMINA
-
-  CORE(["⚡ Sai Chintamani<br/>B.Tech AI · GHRCE Nagpur<br/>CGPA 8.52/10 · 2028"]):::core
-
-  subgraph Systems["🛠️ Agentic & Audit Systems"]
-    direction TB
-    MCP["MCP Semantic Search<br/>TF-IDF · SVD · LSA · Word2Vec"]:::pillar
-    AUDIT["AIDP & Proteus Arc<br/>Leakage Audit · T-GCN · ML Lead"]:::pillar
-    AEOS["AEOS Runtime<br/>AI-Oriented System"]:::pillar
-  end
-
-  subgraph Shipped["🚀 Live Builds & Impact"]
-    direction TB
-    LUMINA["🌕 LUMINA<br/>64 Boids · A* · NavCam"]:::ship
-    APPS["MediReach · PrepMind · Samvaad<br/>Next.js · FastAPI · Gemini · GPT-4o"]:::ship
-  end
-
-  CV --> CORE
-  DATA --> CORE
-  CORE ==> MCP
-  CORE ==> AUDIT
-  CORE ==> AEOS
-  MCP --> LUMINA
-  AUDIT --> APPS
-  AEOS --> LUMINA
