@@ -1,10 +1,19 @@
-</Step>
-  <Step subtitle="30 sec" title="Commit directly to main">
-    Click **Commit changes...**, enter a clear commit message (for example, `Add extra details to README`), keep **Commit directly to the main branch** selected, and click **Commit changes**.
-    *Verification:* The file list timestamp for `README.md` updates from `1 hour ago` to `now`[cite: 2].
-  </Step>
-  <Step subtitle="1 min" title="Update supporting files in docs/ or projects/ if needed">
-    If you want extra detail without cluttering `README.md`, open `docs` or `projects` from the file list, click **Add file** → **Create new file** (or edit an existing file), commit to `main`, and link it from `README.md`[cite: 1, 2].
-    *Verification:* Clicking the new link in the rendered README opens the file with no 404 page.
-  </Step>
-</Steps>
+## 👋 About Me
+
+- 🎓 **3rd-Year B.Tech in AI Engineering** @ G.H. Raisoni College of Engineering, Nagpur — CGPA **8.52/10**, expected graduation **2028**
+- 💼 **Proteus Arc — Machine Learning Head Intern** (6 Oct 2026 – 6 Jan 2027): Leading practical ML & AI engineering workflows, dataset/model evaluation, EEG research readiness, and research-to-production pipelines
+- 📚 **Intellipaat × IIT Indore — AI & Data Science Program** (Nov 2025 – Dec 2026): Structured training in machine learning, data science, and applied AI systems
+- 📜 **Credentials:** [10+ Certifications Portal](#-certifications-portal) (jumps straight to the bottom portal)
+- 🌐 **Profiles:** [Portfolio](https://sai-chintamani-portfolio.vercel.app/index.html) · [GitHub](https://github.com/saichintamani) · [LinkedIn](https://www.linkedin.com/in/sai-chintamani) · [Kaggle](https://www.kaggle.com/saichintamaniai) · [Credly](https://www.credly.com/badges/85b5785e-778a-4478-9905-a2c883e79f89/whatsapp)
+- 🌱 **GSoC 2027 Preparation:** Active open-source contribution track focused on **Computer Vision** and **Python** (preparation goal, not yet selected)
+
+---
+
+## 🧰 Tech Stack & Architecture Flow
+
+```mermaid
+flowchart LR
+  AI[AI & ML<br/>CV · NLP · LLMs · MCP] --> CORE[Sai Chintamani<br/>AI Engineering]
+  SYS[Systems & Data<br/>Python · FastAPI · SQL] --> CORE
+  WEB[Web & Agents<br/>Next.js · React · Supabase] --> CORE
+  OPS[Ship & Scale<br/>Git · Vercel · n8n] --> CORE
