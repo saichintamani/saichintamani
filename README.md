@@ -17,26 +17,26 @@ flowchart LR
   classDef fund fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#E2E8F0
   classDef ship fill:#064E3B,stroke:#34D399,stroke-width:2px,color:#ECFDF5
 
-  subgraph Era1["2024–2025 · AI Fundamentals"]
+  subgraph Era1["2024-2025 AI Fundamentals"]
     direction TB
-    F1["ML & Stats<br/>NumPy · Pandas · Classical ML"]:::fund
-    F2["NLP & Retrieval<br/>TF-IDF · SVD · LSA · Word2Vec"]:::fund
-    F3["Data & Storage<br/>SQL · MySQL · MongoDB · EDA"]:::fund
+    F1["ML and Stats: NumPy, Pandas, Classical ML"]:::fund
+    F2["NLP and Retrieval: TF-IDF, SVD, LSA, Word2Vec"]:::fund
+    F3["Data and Storage: SQL, MySQL, MongoDB, EDA"]:::fund
   end
 
-  CORE(["⚡ Sai Chintamani<br/>AI Systems Evolution"]):::core
+  CORE(["Sai Chintamani - AI Systems Evolution"]):::core
 
-  subgraph Era2["Core Engineering & Audit"]
+  subgraph Era2["Core Engineering and Audit"]
     direction TB
-    MCP["MCP Semantic Search<br/>From-Scratch Retrieval"]:::pillar
-    AIDP["AIDP<br/>Leakage & Mechanistic Audit"]:::pillar
-    AEOS["AEOS<br/>AI-Oriented System"]:::pillar
+    MCP["MCP Semantic Search: From-Scratch Retrieval"]:::pillar
+    AIDP["AIDP: Leakage and Mechanistic Audit"]:::pillar
+    AEOS["AEOS: AI-Oriented System"]:::pillar
   end
 
   subgraph Era3["Shipped AI Applications"]
     direction TB
-    LUMINA["🌕 LUMINA<br/>Vision · Boids · A* · NavCam"]:::ship
-    AGENTS["MediReach · Samvaad · PrepMind<br/>Multi-Agent · Voice · EdTech"]:::ship
+    LUMINA["LUMINA: Vision, Boids, A*, NavCam"]:::ship
+    AGENTS["MediReach, Samvaad, PrepMind: Multi-Agent, Voice, EdTech"]:::ship
   end
 
   F1 --> CORE
@@ -46,7 +46,8 @@ flowchart LR
   CORE ==> AIDP
   CORE ==> AEOS
   MCP --> LUMINA
-
+  AIDP --> AGENTS
+  AEOS --> LUMINA
   ---
 
 ## 🌌 Portfolio
