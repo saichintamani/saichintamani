@@ -118,3 +118,124 @@ flowchart LR
   MCP --> LUMINA
   AIDP --> AGENTS
   AEOS --> LUMINA
+
+  ---
+
+## 🌌 Interactive Portfolio
+
+<div align="center">
+  <a href="https://sai-chintamani-portfolio.vercel.app/index.html" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:1A1A2E&height=120&section=header&text=Explore+My+Interactive+Portfolio&fontSize=36&fontColor=ffffff&animation=fadeIn" width="100%" alt="Portfolio Banner"/>
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://sai-chintamani-portfolio.vercel.app/index.html" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Launch_Live_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF6B00&labelColor=1A1A2E" />
+  </a>
+</p>
+
+---
+
+## 📌 Projects Portal
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🌕 [LUMINA — Lunar Mission Intelligence](https://github.com/saichintamani/Lumina-)
+Chandrayaan-2-inspired 3D WebGL mission intelligence platform centered on Faustini Crater.
+
+🤖 `64 Boids Rovers` · 🧭 `A* Path Planning` · 🧠 `Explainable AI` · ⏱️ `Earth-Moon Latency` · 📸 `NavCam ML HUD`
+
+Features 60 FPS rover swarm simulation, volumetric spectroscopy, solar flare scenarios, and a browser-based AI assistant.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/Lumina-)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Launch_LUMINA-00C7FF?style=flat-square)](https://lumina-zeta-sand.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ [AEOS — AI-Oriented System](https://github.com/saichintamani)
+AI-Oriented System architecture focused on structured AI runtime workflows and systems engineering.
+
+🛠️ `AI Systems` · 📦 `Repository Tracked`
+
+Direct repository link provided below while public sub-repo docs stay organized under the profile.
+
+[![Repo](https://img.shields.io/badge/GitHub-Open_AEOS-181717?style=flat-square&logo=github)](https://github.com/saichintamani)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 [MCP Semantic Search Engine](https://github.com/saichintamani/sai-roadmap-mcp)
+Model Context Protocol server with a **from-scratch semantic search engine** — no external search APIs.
+
+🐍 `Python/NumPy` · 📊 `TF-IDF + SVD` · 🧠 `LSA & Word2Vec` · 🔌 `MCP Protocol`
+
+Implements TF-IDF, SVD, Latent Semantic Analysis, PMI bigram detection, and baseline Word2Vec retrieval.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/sai-roadmap-mcp)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 [MediReach AI](https://github.com/saichintamani/MediReach-AI)
+Multi-agent rural and emergency healthcare platform built for the **"Agents for Good"** track.
+
+🤖 `4 Agents` · 🖥️ `Next.js` · 🧠 `Gemini` · 📍 `Google Places` · 🛡️ `Prompt-Injection Defenses`
+
+Coordinates Locator, First-Aid, Medicine, and Scheme agents with prompt-injection defenses and a 3D digital twin UI.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/MediReach-AI)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Launch_MediReach-00C7FF?style=flat-square)](https://medireach-gamma.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 [AIDP — AI Interpretability & Detection Platform](https://github.com/saichintamani/AIDP)
+Temporal Leakage Detection and Mechanistic Interpretability Engine for ML auditing.
+
+🧪 `Temporal Leakage` · 🔍 `Mechanistic Interpretability` · 📋 `14 Mechanistic Tests`
+
+Audits pipelines for temporal leakage and evaluates interpretability across a 14-test mechanistic suite.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/AIDP)
+
+</td>
+<td width="50%" valign="top">
+
+### 📖 [PrepMind AI](https://github.com/saichintamani/PrepMind-Ai)
+EdTech SaaS platform for Indian engineering students' placement and technical interview prep.
+
+🖥️ `React/Vite` · 🎯 `DSA IDE` · 🧠 `GPT-4o`
+
+Includes authentication, Razorpay integration, PDF-to-Quiz AI pipelines, and an `#FF6B00` brand system.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/PrepMind-Ai)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Launch_PrepMind-00C7FF?style=flat-square)](https://prep-mind-ai-chi.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" colspan="2">
+
+### 🗣️ [Samvaad AI](https://github.com/saichintamani/SamvaadAI)
+Real-time multilingual conversational intelligence platform for voice and text workflows.
+
+🤖 `Real-time AI` · 🎙️ `Speech-to-Text` · 🧠 `LLM Orchestration`
+
+Combines dynamic voice visualization with responsive chat interfaces for low-latency interaction.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/saichintamani/SamvaadAI)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE-Launch_Samvaad-00C7FF?style=flat-square)](https://samvaadai.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+📄 [Browse all repositories →](https://github.com/saichintamani?tab=repositories)
