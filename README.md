@@ -10,10 +10,39 @@
 ---
 
 ## 🧰 Tech Stack & Architecture Flow
-
 ```mermaid
 flowchart LR
-  AI[AI & ML<br/>CV · NLP · LLMs · MCP] --> CORE[Sai Chintamani<br/>AI Engineering]
-  SYS[Systems & Data<br/>Python · FastAPI · SQL] --> CORE
-  WEB[Web & Agents<br/>Next.js · React · Supabase] --> CORE
-  OPS[Ship & Scale<br/>Git · Vercel · n8n] --> CORE
+  classDef core fill:#0D1117,stroke:#FF6B00,stroke-width:3px,color:#FFFFFF,font-weight:bold
+  classDef pillar fill:#1A1A2E,stroke:#FF6B00,stroke-width:2px,color:#FFFFFF
+  classDef stack fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#E2E8F0
+  classDef ship fill:#064E3B,stroke:#34D399,stroke-width:2px,color:#ECFDF5
+
+  subgraph Foundations["🧠 Foundations & Research"]
+    direction TB
+    CV["Computer Vision & NLP<br/>CV · PyTorch · NumPy · Stats"]:::stack
+    DATA["Data & EEG Pipelines<br/>SQL · MySQL · MongoDB · EDA"]:::stack
+  end
+
+  CORE(["⚡ Sai Chintamani<br/>B.Tech AI · GHRCE Nagpur<br/>CGPA 8.52/10 · 2028"]):::core
+
+  subgraph Systems["🛠️ Agentic & Audit Systems"]
+    direction TB
+    MCP["MCP Semantic Search<br/>TF-IDF · SVD · LSA · Word2Vec"]:::pillar
+    AUDIT["AIDP & Proteus Arc<br/>Leakage Audit · T-GCN · ML Lead"]:::pillar
+    AEOS["AEOS Runtime<br/>AI-Oriented System"]:::pillar
+  end
+
+  subgraph Shipped["🚀 Live Builds & Impact"]
+    direction TB
+    LUMINA["🌕 LUMINA<br/>64 Boids · A* · NavCam"]:::ship
+    APPS["MediReach · PrepMind · Samvaad<br/>Next.js · FastAPI · Gemini · GPT-4o"]:::ship
+  end
+
+  CV --> CORE
+  DATA --> CORE
+  CORE ==> MCP
+  CORE ==> AUDIT
+  CORE ==> AEOS
+  MCP --> LUMINA
+  AUDIT --> APPS
+  AEOS --> LUMINA
