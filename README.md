@@ -272,10 +272,58 @@ Combines dynamic voice visualization with responsive chat interfaces for low-lat
 ## 🗺️ 2026 Roadmap & AI Engineering Pipeline
 
 ```mermaid
-flowchart LR
-  Q1["Q1: Math, Stats & SQL"] --> Q2["Q2: DL, NLP & Agents"]
-  Q2 --> Q3["Q3: LLM Systems & Hackathons"]
-  Q3 --> Q4["Q4: CV, MCP, LUMINA & GSoC Prep"]
+flowchart TD
+  classDef hub fill:#0D1117,stroke:#FF6B00,stroke-width:4px,color:#FFFFFF,font-weight:bold
+  classDef q1 fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#E2E8F0
+  classDef q2 fill:#1E1B4B,stroke:#A855F7,stroke-width:2px,color:#F3E8FF
+  classDef q3 fill:#1A1A2E,stroke:#FF6B00,stroke-width:2px,color:#FFF7ED
+  classDef q4 fill:#064E3B,stroke:#34D399,stroke-width:2.5px,color:#ECFDF5
+  classDef goal fill:#451A03,stroke:#FBBF24,stroke-width:2.5px,color:#FEF3C7
+
+  HUB(["2026 AI Engineering Pipeline - Sai Chintamani"]):::hub
+
+  subgraph Q1["Q1 - Foundations and Data Layer"]
+    direction LR
+    Q1A["Math, Stats and Linear Algebra"]:::q1
+    Q1B["SQL, MySQL and MongoDB Pipelines"]:::q1
+    Q1C["Classical ML and Feature Engineering"]:::q1
+  end
+
+  subgraph Q2["Q2 - Neural Systems and Agents"]
+    direction LR
+    Q2A["Deep Learning and NLP"]:::q2
+    Q2B["MediReach AI - 4 Agents"]:::q2
+    Q2C["Samvaad AI - Voice Intelligence"]:::q2
+  end
+
+  subgraph Q3["Q3 - Scale, Audit and Competitions"]
+    direction LR
+    Q3A["PrepMind AI - EdTech SaaS"]:::q3
+    Q3B["SIH 2026 and BAH Round 1"]:::q3
+    Q3C["Intellipaat x IIT Indore Track"]:::q3
+  end
+
+  subgraph Q4["Q4 - Frontier Systems and Open Source"]
+    direction LR
+    Q4A["MCP Semantic Search - SVD and LSA"]:::q4
+    Q4B["AEOS Runtime and AIDP Audit"]:::q4
+    Q4C["LUMINA - 3D Lunar Twin"]:::q4
+    Q4D["Proteus Arc ML Head Intern"]:::q4
+  end
+
+  NEXT(["Horizon - GSoC 2027 CV and Python + Mechanistic Interpretability"]):::goal
+
+  HUB ==> Q1
+  Q1A --> Q1B --> Q1C
+  Q1 ==> Q2
+  Q2A --> Q2B --> Q2C
+  Q2 ==> Q3
+  Q3A --> Q3B --> Q3C
+  Q3 ==> Q4
+  Q4A --> Q4B --> Q4C --> Q4D
+  Q4 ==> NEXT
+
+  linkStyle 0,1,2,3,4,5,6,7,8,9,10,11,12,13 stroke:#FF6B00,stroke-width:2.5px,stroke-dasharray:6 4
 ```
 
 📄 Full breakdown in [docs/roadmap.md](docs/roadmap.md)
