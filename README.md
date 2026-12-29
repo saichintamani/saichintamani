@@ -61,33 +61,20 @@
 ```yaml
 name:        Sai Chintamani
 role:        AI Engineering Student | Aspiring AI/ML Engineer
-focus:       Multi-Agent Systems · LLMs · Applied AI Research · Computer Vision
-education:   B.Tech AI Engineering, GHRCE Nagpur (3rd Year · 6th Semester)
+education:   B.Tech Artificial Intelligence, GHRCE Nagpur (3rd Year)
 cgpa:        8.52 / 10
-based_in:    Nagpur, Maharashtra, India
-currently:   Exploring AI Research, Agentic Systems & Production-Grade AI
-experience:  ML Engineering Intern · Proteus Arc (Oct 2026 – Jan 2027)
-programme:   AI & Data Science · Intellipaat (Academic Association with IIT Indore)
-learning:    Deep Learning · Research Engineering · RAG · Cloud AI
-linkedin:    linkedin.com/in/sai-chintamani-a87b5b315
-github:      github.com/saichintamani
-portfolio:   sai-chintamani-portfolio.vercel.app
-
-- 🎓 3rd-year B.Tech in Artificial Intelligence Engineering (6th Semester) @ G.H. Raisoni College of Engineering, Nagpur — CGPA: 8.52/10.
-- 📚 Pursuing the AI & Data Science Programme at Intellipaat, in academic association with IIT Indore (November 2025 – December 2026), strengthening my foundations in machine learning, data science and applied AI.
-- 🌕 Built LUMINA – Lunar Mission Intelligence — an ISRO-inspired lunar digital twin featuring 3D lunar simulation, autonomous rover coordination, A* path planning, ML-based vision and mission intelligence.
-- 🧠 Developing AOS — exploring intelligent agent orchestration, autonomous workflows and advanced AI system architectures.
-- 🔬 Developed AIDP – Temporal Leakage Detection & Mechanistic Interpretability Engine, focused on temporal leakage detection, mechanistic interpretability and AI system auditing.
-- 🤖 Built MediReach AI — a multi-agent rural healthcare assistance platform designed around accessible healthcare and intelligent agent workflows.
-- 🗣️ Architected Samvaad AI — a real-time conversational intelligence platform exploring advanced AI-powered interactions.
-- 🚀 Building PrepMind AI — an EdTech SaaS platform focused on placement preparation for Indian engineering students.
-- 🔍 Developed sai-roadmap-mcp — a Model Context Protocol server featuring a from-scratch semantic search engine using TF-IDF, SVD and PMI.
-- 💼 ML Engineering Intern @ Proteus Arc — gaining practical experience in machine learning engineering and applied AI (October 2026 – January 2027).
-- 🏆 Smart India Hackathon (SIH) 2026: Achieved recognition during the internal selection process at GHRCE Nagpur, with the project nominated/selected for the national-level SIH process.
-- 🛰️ Bharatiya Antariksh Hackathon 2026: Successfully cleared Round 1, participating in a space-technology-focused innovation challenge.
-- 📜 Earned 10+ professional certifications across Google Cloud, Microsoft Azure, Oracle and IEEE-led programmes.
-- 📚 Following a structured 2026–2028 AI Engineering & Research Roadmap, focusing on ML fundamentals, deep learning, research papers, LLMs and production-grade AI systems.
-- 🌍 Based in Nagpur, India — passionate about building impactful technology, exploring AI research, solo travelling and photography.
+focus:       Machine Learning · Agentic AI · LLMs · Computer Vision
+experience:  ML Engineering Intern @ Proteus Arc
+programme:   AI & Data Science @ Intellipaat (IIT Indore Association)
+location:    Nagpur, India
+- 🎓 Third-year B.Tech Artificial Intelligence Engineering student passionate about applied AI and research.
+- 📚 Pursuing the AI & Data Science Programme at Intellipaat, in academic association with IIT Indore.
+- 💼 ML Engineering Intern at Proteus Arc.
+- 🚀 Building AI solutions including LUMINA, AOS, AIDP and MediReach AI.
+- 🏆 Smart India Hackathon 2026: Recognised in the institute-level selection process; project nominated for the national-level stage.
+- 🛰️ Bharatiya Antariksh Hackathon 2026: Successfully cleared Round 1.
+- 🔬 Exploring machine learning research, intelligent agents, computer vision and scalable AI systems.
+🌐 Portfolio · LinkedIn · GitHub
 
 ## 🧰 Tech Stack & Parameter Matrix
 
