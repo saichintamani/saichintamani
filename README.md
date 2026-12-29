@@ -82,32 +82,49 @@ location:    Nagpur, India
 mindmap
   root((Sai's Core<br/>Arsenal))
     AI & ML
+      Machine Learning
+      Deep Learning
+      Computer Vision
       LLM Orchestration
       Prompt Engineering
+      RAG Pipelines
       Semantic Search
       Multi-Agent Systems
+      Model Interpretability
     Frontend
       React & Next.js
+      TypeScript
       Tailwind CSS
       Vite
       Framer Motion
+      JavaScript
     Backend
       Node.js
       Python
       FastAPI
+      REST APIs
       Supabase
-    DevOps & Tools
+      Database Integration
+    Cloud & DevOps
+      Google Cloud
+      Microsoft Azure
+      Oracle Cloud
       Git & GitHub
       Vercel
       Model Context Protocol
       n8n Automation
-```
+    Tools & Platforms
+      VS Code
+      Figma
+      Gemini
+      OpenAI
+      NumPy
+      Razorpay
+      Clerk
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,react,nextjs,fastapi,supabase,nodejs,javascript,html,css,git,github,figma,vscode" />
-</p>
-
-<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nextjs,fastapi,supabase,nodejs,javascript,typescript,html,css,tailwind,vite,git,github,figma,vscode,vercel" />
+</p><p align="center">
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
