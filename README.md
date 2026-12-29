@@ -375,6 +375,7 @@ flowchart TD
   <img src="https://img.shields.io/badge/⚡_IEEE-Cygnus_%26_MCP-A855F7?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/🎓_IIT_Bombay_Python-94%25_Peak-34D399?style=for-the-badge&labelColor=0D1117" />
 </p>
+
 ---
 
 ## 📈 Profile Summary Cards
@@ -396,10 +397,6 @@ flowchart TD
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=saichintamani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=FF6B00" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=saichintamani&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saichintamani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00" width="40%" />
 </p>
 
 <p align="center">
