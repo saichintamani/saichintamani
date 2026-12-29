@@ -116,7 +116,8 @@ flowchart LR
   MCP --> LUMINA
   AIDP --> AGENTS
   AEOS --> LUMINA
-## 🌌 Interactive Portfolio
+  
+ 🌌 Interactive Portfolio
 
 <div align="center">
   <a href="https://sai-chintamani-portfolio.vercel.app/index.html" target="_blank">
