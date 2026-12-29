@@ -78,8 +78,6 @@
 
 ---
 
-## 🧰 Tech Stack & Architecture Flow
-
 ```mermaid
 flowchart LR
   classDef core fill:#0D1117,stroke:#FF6B00,stroke-width:3px,color:#FFFFFF,font-weight:bold
@@ -118,7 +116,6 @@ flowchart LR
   MCP --> LUMINA
   AIDP --> AGENTS
   AEOS --> LUMINA
-
 ## 🌌 Interactive Portfolio
 
 <div align="center">
