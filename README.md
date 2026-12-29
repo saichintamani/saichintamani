@@ -117,7 +117,7 @@ flowchart LR
   CORE ==> AEOS
   MCP --> LUMINA
   AIDP --> AGENTS
-  AEOS --> LUMINA```
+  AEOS --> LUMINA
 
 ## 🌌 Interactive Portfolio
 
