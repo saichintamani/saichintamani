@@ -341,15 +341,15 @@ flowchart TD
 
 </div>
 
-| ☁️ Cloud & AI Platforms | 🤖 Generative AI | 🐍 Python & Data |
+| ☁️ Cloud & AI | 🤖 Generative AI | 🐍 Python & Data |
 |---|---|---|
-| Google Cloud — *Intro to AI & ML* (Jun 2025) | Microsoft Azure — *GenAI for Business w/ OpenAI* (May 2024) | IIT Bombay (Spoken Tutorial) — *Python 3.4.3 Training* — Score: **90.1%** (Nov 2025) |
-| Microsoft India — *Intro to AI & ML* (May 2024) | Google × Kaggle — *5-Day AI Agents: Vibe Coding* (2026) | IIT Bombay (Spoken Tutorial) — *Python for Machine Learning* — Score: **94.0%** (Jun 2026) |
-| Oracle — *Cloud Infra AI Foundations Associate* (Oct 2025) ✅ | | Intellipaat — *SQL Course Certification* — Credential ID `31679-913167-374099` ✅ |
+| **Google Cloud**<br/>Intro to AI & ML (Jun 2025) | **Microsoft Azure**<br/>GenAI for Business w/ OpenAI (May 2024) | **IIT Bombay (Spoken Tutorial)**<br/>Python 3.4.3 · **90.1%** (Nov 2025) |
+| **Microsoft India**<br/>Intro to AI & ML (May 2024) | **Google × Kaggle**<br/>5-Day AI Agents: Vibe Coding (2026) | **IIT Bombay (Spoken Tutorial)**<br/>Python for ML · **94.0%** (Jun 2026) |
+| **Oracle** ✅<br/>Cloud Infra AI Foundations (Oct 2025) | | **Intellipaat** ✅<br/>SQL · ID `31679-913167-374099` |
 
 <div align="center">
 
-**10+ Certifications** &nbsp;·&nbsp; **3 with verified credential links** &nbsp;·&nbsp; **4 issuing platforms**
+**10+ Certifications** · **3 Verified Credentials** · **4 Issuers**
 
 📄 [Full breakdown with skills tagged →](docs/certifications.md)
 
