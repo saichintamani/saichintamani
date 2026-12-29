@@ -8,7 +8,7 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=FF6B00&center=true&vCenter=true&width=900&lines=AI+Engineering+Student;Computer+Vision;Machine+Learning;Multi-Agent+Systems;LUMINA;AOS+and+AIDP;MCP+Development;SIH+2026;Bharatiya+Antariksh+Hackathon+2026;AI+Research+and+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=FF6B00&center=true&vCenter=true&width=900&lines=AI+Engineering+Student;Computer+Vision;Machine+Learning;Multi-Agent+Systems;LUMINA;AEOS+and+AIDP;MCP+Development;SIH+2026;Bharatiya+Antariksh+Hackathon+2026;AI+Research+and+Engineering" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -78,6 +78,8 @@
 
 ---
 
+## 🧰 Tech Stack & Architecture Flow
+
 ```mermaid
 flowchart LR
   classDef core fill:#0D1117,stroke:#FF6B00,stroke-width:3px,color:#FFFFFF,font-weight:bold
@@ -116,8 +118,25 @@ flowchart LR
   MCP --> LUMINA
   AIDP --> AGENTS
   AEOS --> LUMINA
-  
- 🌌 Interactive Portfolio
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nextjs,fastapi,supabase,nodejs,javascript,html,css,git,github,figma,vscode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer_Vision-FF6B00?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-FF6B00?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+---
+
+## 🌌 Interactive Portfolio
 
 <div align="center">
   <a href="https://sai-chintamani-portfolio.vercel.app/index.html" target="_blank">
@@ -235,3 +254,148 @@ Combines dynamic voice visualization with responsive chat interfaces for low-lat
 </table>
 
 📄 [Browse all repositories →](https://github.com/saichintamani?tab=repositories)
+
+---
+
+## 🚀 Live Deployments & Demonstrations
+
+| Project | Live URL | Description |
+|---|---|---|
+| 🌕 **LUMINA — Lunar Mission Intelligence** | 🌐 [lumina-zeta-sand.vercel.app](https://lumina-zeta-sand.vercel.app/) | 3D lunar simulation — A* path planning, NavCam, Boids Swarm, AI Orchestrator & Earth-Moon Latency. |
+| 🏥 **MediReach AI** | 🌐 [medireach-gamma.vercel.app](https://medireach-gamma.vercel.app/) | AI-powered rural and emergency healthcare platform. |
+| 📖 **PrepMind AI** | 🌐 [prep-mind-ai-chi.vercel.app](https://prep-mind-ai-chi.vercel.app/) | EdTech placement prep SaaS and PDF-to-Quiz generators. |
+| 🗣️ **Samvaad AI** | 🌐 [samvaadai.vercel.app](https://samvaadai.vercel.app/) | Real-time multilingual voice intelligence platform. |
+| 🔍 **MCP Server Repo** | 📦 [sai-roadmap-mcp](https://github.com/saichintamani/sai-roadmap-mcp) | Model Context Protocol server with from-scratch semantic search. |
+
+---
+
+## 🗺️ 2026 Roadmap & AI Engineering Pipeline
+
+```mermaid
+flowchart LR
+  Q1["Q1: Math, Stats & SQL"] --> Q2["Q2: DL, NLP & Agents"]
+  Q2 --> Q3["Q3: LLM Systems & Hackathons"]
+  Q3 --> Q4["Q4: CV, MCP, LUMINA & GSoC Prep"]
+```
+
+📄 Full breakdown in [docs/roadmap.md](docs/roadmap.md)
+
+---
+
+## 🎓 Certifications Portal
+
+<table align="center" width="100%">
+<tr><td>
+
+<div align="center">
+
+### 📜 Credentials Dashboard
+
+</div>
+
+| ☁️ Cloud & AI Platforms | 🤖 Generative AI | 🐍 Python & Data |
+|---|---|---|
+| Google Cloud — *Intro to AI & ML* (Jun 2025) | Microsoft Azure — *GenAI for Business w/ OpenAI* (May 2024) | IIT Bombay (Spoken Tutorial) — *Python 3.4.3 Training* — Score: **90.1%** (Nov 2025) |
+| Microsoft India — *Intro to AI & ML* (May 2024) | Google × Kaggle — *5-Day AI Agents: Vibe Coding* (2026) | IIT Bombay (Spoken Tutorial) — *Python for Machine Learning* — Score: **94.0%** (Jun 2026) |
+| Oracle — *Cloud Infra AI Foundations Associate* (Oct 2025) ✅ | | Intellipaat — *SQL Course Certification* — Credential ID `31679-913167-374099` ✅ |
+
+<div align="center">
+
+**10+ Certifications** &nbsp;·&nbsp; **3 with verified credential links** &nbsp;·&nbsp; **4 issuing platforms**
+
+📄 [Full breakdown with skills tagged →](docs/certifications.md)
+
+</div>
+
+</td></tr>
+</table>
+
+### 🏆 Hackathons & Competitions (2025–2026)
+
+- **Smart India Hackathon 2026** — Selected at the internal college-level stage and nominated/selected for the national-level selection stage.
+- **Bharatiya Antariksh Hackathon 2026** — Cleared Round 1 ([Verification Certificate](https://certificate.hack2skill.com/verify/2026H2S06BAH-P34727)).
+- **IEEE Computer Society** — *Cygnus 2025 Hackathon* (Nov 2025).
+- **IEEE CIS** — *Talk To Code: MCP Agentverse* (Aug 2025).
+
+---
+
+## 🏆 Trophies & Milestones
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=saichintamani&theme=tokyonight&margin-w=15&margin-h=15&column=7&no-frame=true" alt="GitHub Trophies" />
+</p>
+
+---
+
+## 📈 Profile Summary Cards
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saichintamani&theme=tokyonight" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saichintamani&theme=tokyonight" width="24%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saichintamani&theme=tokyonight" width="24%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saichintamani&theme=tokyonight" width="24%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saichintamani&theme=tokyonight&utcOffset=+5.5" width="24%" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=saichintamani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=FF6B00" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saichintamani&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saichintamani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B00" width="40%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saichintamani&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=FF6B00&line=FF6B00&point=FFFFFF" width="100%" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/saichintamani/saichintamani/output/github-contribution-grid-snake-dark.svg">
+  </picture>
+</p>
+
+> Auto-updates daily via [.github/workflows/snake.yml](.github/workflows/snake.yml)
+
+---
+
+## 📫 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sai-chintamani">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/saichintamani">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://sai-chintamani-portfolio.vercel.app/index.html">
+    <img src="https://img.shields.io/badge/Portfolio-Live-FF6B00?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/saichintamaniai">
+    <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/badges/85b5785e-778a-4478-9905-a2c883e79f89/whatsapp">
+    <img src="https://img.shields.io/badge/Credly-Badge-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>🔭 Currently exploring computer vision, multi-agent orchestration, GSoC 2027 prep & EdTech for engineering students in India</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:FF6B00,100:0D1117&height=120&section=footer&animation=fadeIn" width="100%"/>
